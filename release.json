@@ -1,0 +1,17 @@
+{
+  "category": "tweaks",
+  "license": "default_mit",
+  "description": "Prevents landmines from damaging space platform tiles when they explode. Factorio 2.1 fork of [SpaceMines](https://mods.factorio.com/mod/SpaceMines) by chipgeek_jr.",
+  "tags": [
+    "combat"
+  ],
+  "files": [
+    "info.json",
+    "data-final-fixes.lua",
+    "changelog.txt",
+    "thumbnail.png",
+    "README.md",
+    "LICENSE",
+    "locale"
+  ]
+}

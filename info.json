@@ -1,14 +1,13 @@
 {
-  "name": "SpaceMines",
-  "version": "1.0.0",
-  "factorio_version": "2.0",
+  "name": "zephreo_space_mines",
+  "version": "1.0.1",
+  "factorio_version": "2.1",
   "title": "SpaceMines",
-  "author": "chipgeek_jr",
-  "homepage": "",
-  "license": "",
+  "author": "chipgeek_jr, Zephreo",
+  "homepage": "https://mods.factorio.com/mod/SpaceMines",
   "description": "Makes landmines usable on space platorms again.",
   "dependencies": [
-    "base >= 2.0",
-    "space-age >= 2.0.24"
+    "base >= 2.1.0",
+    "space-age >= 2.1.0"
   ]
 }
