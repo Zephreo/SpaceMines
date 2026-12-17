@@ -1,0 +1,1 @@
+table.remove(data.raw["land-mine"]["land-mine"].action.action_delivery.source_effects, 4)

@@ -1,0 +1,14 @@
+{
+  "name": "SpaceMines",
+  "version": "1.0.0",
+  "factorio_version": "2.0",
+  "title": "SpaceMines",
+  "author": "chipgeek_jr",
+  "homepage": "",
+  "license": "",
+  "description": "Makes landmines usable on space platorms again.",
+  "dependencies": [
+    "base >= 2.0",
+    "space-age >= 2.0.24"
+  ]
+}
